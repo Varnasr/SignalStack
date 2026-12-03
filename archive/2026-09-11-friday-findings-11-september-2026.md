@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-11. Published at [https://varna.substack.com/p/friday-findings-11-september-2026](https://varna.substack.com/p/friday-findings-11-september-2026). This file is a generated copy; the Substack post is the original.*
 
-[![Editorial-style Research Rundown cover with a paper-textured research desk featuring charts and sketches on work, tuberculosis diagnosis, Nepal’s flood reconstruction, fertiliser use and food-system pressures to 2050.](https://substackcdn.com/image/fetch/$s_!7RYv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5a812cc-7d78-4dfd-824e-c35a0927f7f4_1672x941.png)](https://substackcdn.com/image/fetch/$s_!7RYv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5a812cc-7d78-4dfd-824e-c35a0927f7f4_1672x941.png)
-*Friday Findings - 11th September 2026*
+[![Research Rundown cover for: Friday Findings | 11 September 2026](https://substackcdn.com/image/fetch/$s_!o-Nm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5bc45ba8-389c-4689-a7fb-7082404a2cdd_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!o-Nm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5bc45ba8-389c-4689-a7fb-7082404a2cdd_1920x1080.png)
+*Cover for Friday Findings | 11 September 2026.*
 
 I have kept this edition to six items. Several newly indexed papers failed the recency test, while others offered too little evidence to justify inclusion.
 

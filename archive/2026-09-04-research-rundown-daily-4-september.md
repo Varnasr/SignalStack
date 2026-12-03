@@ -11,7 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-04. Published at [https://varna.substack.com/p/research-rundown-daily-4-september](https://varna.substack.com/p/research-rundown-daily-4-september). This file is a generated copy; the Substack post is the original.*
 
-[![image](https://substackcdn.com/image/fetch/$s_!qPZK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F427589e4-7966-449b-855d-fd669f63c552_1672x941.png)](https://substackcdn.com/image/fetch/$s_!qPZK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F427589e4-7966-449b-855d-fd669f63c552_1672x941.png)
+[![Research Rundown cover for: Research Rundown DAILY— 4 September 2026](https://substackcdn.com/image/fetch/$s_!o0Ib!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F047284e6-21b5-466a-b83b-e8a34aee2cb1_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!o0Ib!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F047284e6-21b5-466a-b83b-e8a34aee2cb1_1920x1080.png)
+*Cover for Research Rundown DAILY— 4 September 2026.*
 
 ## FIVE THINGS WORTH KNOWING
 
@@ -170,3 +171,13 @@ Couttenier, Mathieu, Jérémy Laurent-Lucchetti, and Lore Vandewalle. “Inequal
 
 Ministry of Tribal Affairs, Government of India. “Ministry of Tribal Affairs Reviews Progress of PM-JANMAN and DA-JGUA; Announces Key Initiatives for Strengthening Tribal Development.” 3 September 2026.
 [https://www.pib.gov.in/PressReleasePage.aspx?PRID=2306616&lang=2&reg=48](https://reference-url-citation.invalid/32)
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

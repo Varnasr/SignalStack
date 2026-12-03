@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-09. Published at [https://varna.substack.com/p/research-rundown-daily-9-september](https://varna.substack.com/p/research-rundown-daily-9-september). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown DAILY cover for 9 September 2026, showing layered South Asian research records on food safety, literacy, social protection and disaster reconstruction around a circular sampling frame, in a textured cream, teal and rust editorial collage.](https://substackcdn.com/image/fetch/$s_!A6yZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F245324c0-8412-4b94-a8ce-b8f40af0384b_1672x941.png)](https://substackcdn.com/image/fetch/$s_!A6yZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F245324c0-8412-4b94-a8ce-b8f40af0384b_1672x941.png)
-*The Research Rundown Daily - 9th September 2026*
+[![Research Rundown cover for: Research Rundown DAILY 9 September 2026](https://substackcdn.com/image/fetch/$s_!-weo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff873322-79f6-4c64-b80d-e5ec971c9dda_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!-weo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff873322-79f6-4c64-b80d-e5ec971c9dda_1920x1080.png)
+*Cover for Research Rundown DAILY 9 September 2026.*
 
 ## five things worth knowing
 
@@ -139,3 +139,13 @@ A useful discipline for reading development data is therefore remarkably old-fas
 [Original Goraya working paper PDF](https://bw.bse.eu/wp-content/uploads/2019/07/1104-file.pdf)
 
 ##
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2024-06-05. Published at [https://varna.substack.com/p/the-research-rundown-june-edition](https://varna.substack.com/p/the-research-rundown-june-edition). This file is a generated copy; the Substack post is the original.*
 
-[![Hand-drawn Research Rundown illustration for June 2024, combining climate and health education, migration and adaptation, public-health intelligence, information mapping, South Asia research, books and visual culture.](https://substackcdn.com/image/fetch/$s_!L8kA!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e943809-323e-4de5-b516-2a40e3d302a9_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!L8kA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e943809-323e-4de5-b516-2a40e3d302a9_1536x1024.png)
-*In Research Rundown - June 2024...*
+[![Research Rundown cover for: The Research Rundown | June 2024](https://substackcdn.com/image/fetch/$s_!ZY9Q!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37cc5d31-ebd2-44e8-9780-a72deee843cc_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!ZY9Q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37cc5d31-ebd2-44e8-9780-a72deee843cc_1920x1080.png)
+*Cover for The Research Rundown | June 2024.*
 
 **Dear Readers,**
 
@@ -294,3 +294,13 @@ See you next time.
 
 Varna Sri Raman
 ***Editor, The Research Rundown***
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

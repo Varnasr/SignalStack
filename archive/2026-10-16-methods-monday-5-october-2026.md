@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-16. Published at [https://varna.substack.com/p/methods-monday-5-october-2026](https://varna.substack.com/p/methods-monday-5-october-2026). This file is a generated copy; the Substack post is the original.*
 
-[![image](https://substackcdn.com/image/fetch/$s_!Bq5P!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3fae16e-3e12-4059-b6f2-e4834b9c824a_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!Bq5P!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3fae16e-3e12-4059-b6f2-e4834b9c824a_1536x1024.png)
-*Research Rundown Methods Monday - 5 October, 2026*
+[![Research Rundown cover for: Methods Monday | 5 October 2026](https://substackcdn.com/image/fetch/$s_!CX2Y!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F02fbc1b5-d7ef-4f3c-8914-802d4e9a0bd9_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!CX2Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F02fbc1b5-d7ef-4f3c-8914-802d4e9a0bd9_1920x1080.png)
+*Cover for Methods Monday | 5 October 2026.*
 
 A questionnaire can record an answer accurately and still measure the wrong thing. A change in question order may alter what respondents think they are being asked. A different interview mode may change what they are willing to disclose. A statistical model may produce precise local estimates while making assumptions that are difficult to defend.
 

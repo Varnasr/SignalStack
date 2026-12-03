@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-27. Published at [https://varna.substack.com/p/research-rundown-daily-26-september](https://varna.substack.com/p/research-rundown-daily-26-september). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown DAILY cover for 26 September 2026, showing falling Gulf labour approvals for Nepali workers alongside still-high remittance inflows, illustrating the lag between weaker overseas recruitment and its eventual effect on household income.](https://substackcdn.com/image/fetch/$s_!vdPg!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ae2013-55bc-40cd-a4ef-5bce505281bf_1672x941.png)](https://substackcdn.com/image/fetch/$s_!vdPg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ae2013-55bc-40cd-a4ef-5bce505281bf_1672x941.png)
-*Research Rundown DAILY for Setember 26th 2026*
+[![Research Rundown cover for: Research Rundown DAILY - 26 September 2026](https://substackcdn.com/image/fetch/$s_!iJsr!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04c0d379-6419-4a66-9621-1430131e2737_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!iJsr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04c0d379-6419-4a66-9621-1430131e2737_1920x1080.png)
+*Cover for Research Rundown DAILY - 26 September 2026.*
 
 ## FIVE THINGS WORTH KNOWING
 
@@ -157,3 +157,13 @@ That is worth returning to in Methods Monday when we look at leading, contempora
 [Share](https://varna.substack.com/p/research-rundown-daily-26-september?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
 ###
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

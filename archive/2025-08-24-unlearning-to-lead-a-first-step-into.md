@@ -11,7 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2025-08-24. Published at [https://varna.substack.com/p/unlearning-to-lead-a-first-step-into](https://varna.substack.com/p/unlearning-to-lead-a-first-step-into). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown Good Reads cover for “Unlearning to Lead: A First Step into Politics,” with books labelled Question, Listen, Unlearn, Rethink and Act beside an open notebook, map and writing desk, set against a government-building backdrop in the series’ textured cream, teal, rust and ochre editorial style.](https://substackcdn.com/image/fetch/$s_!2Nnm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac466fca-8aa8-401d-820c-18b7f0177c89_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!2Nnm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac466fca-8aa8-401d-820c-18b7f0177c89_1536x1024.png)
+[![Research Rundown cover for: Good Reads 4# Unlearning to Lead: A First Step into Politics](https://substackcdn.com/image/fetch/$s_!0MjD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F267e731c-a0b8-4167-b38a-652a24c0f1a3_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!0MjD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F267e731c-a0b8-4167-b38a-652a24c0f1a3_1920x1080.png)
+*Cover for Good Reads 4# Unlearning to Lead: A First Step into Politics.*
 
 *A slightly different Good Read this time. Usually, this series looks outward, at an essay, paper or report by someone else. This one looks back at something I wrote a year ago, at the beginning of the Dr. Manmohan Singh Fellowship, about expertise, politics and what it means to unlearn some of the habits we carry into public life.*
 
@@ -34,5 +35,3 @@ Finally, we heard from Ajoy Kumar who gave us our moral compass. In a room full 
 Sitting there as one of the only two economists in the cohort, I felt a familiar identity dissolve. My models are still my language, but they are no longer my destination. They are simply one dialect in a much richer conversation about power, society, and justice. This fellowship is not an extension of my career; it is a fundamental recalibration of my purpose. We are fifty individual streams of experience—a surgeon, a tech entrepreneur, a lawyer, me and so many more —now merging into a single current, tasked with the messy, magnificent work of helping to build a more thoughtful India.
 
 The commencement is over. The real education has just begun.
-
-[Share](https://varna.substack.com/p/unlearning-to-lead-a-first-step-into?utm_source=substack&utm_medium=email&utm_content=share&action=share)

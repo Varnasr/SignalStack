@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-21. Published at [https://varna.substack.com/p/methods-monday-21-september-2026](https://varna.substack.com/p/methods-monday-21-september-2026). This file is a generated copy; the Substack post is the original.*
 
-[![Editorial desk illustration for Methods Monday showing a household questionnaire, SMS survey invitation, rooftop sampling map, district-level estimates, field notes and measuring tools.](https://substackcdn.com/image/fetch/$s_!JFA5!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7344e2d-ef6f-42d0-98d9-ffe837f526d4_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!JFA5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7344e2d-ef6f-42d0-98d9-ffe837f526d4_1536x1024.png)
-*Methods Monday - 21 September 2026*
+[![Research Rundown cover for: Methods Monday | 21 September 2026](https://substackcdn.com/image/fetch/$s_!69Ny!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fea3b22-a915-41ee-9f22-174cb0de6726_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!69Ny!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fea3b22-a915-41ee-9f22-174cb0de6726_1920x1080.png)
+*Cover for Methods Monday | 21 September 2026.*
 
 This is a short issue. The week’s useful methods work concerns voice responses, SMS contact and small-area estimation. I have also gone back for two recent papers we missed, including an India study on replacing household listing with satellite-derived rooftop data.
 

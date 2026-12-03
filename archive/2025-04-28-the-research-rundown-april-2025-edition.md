@@ -11,7 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2025-04-28. Published at [https://varna.substack.com/p/the-research-rundown-april-2025-edition](https://varna.substack.com/p/the-research-rundown-april-2025-edition). This file is a generated copy; the Substack post is the original.*
 
-[![image](https://substackcdn.com/image/fetch/$s_!L5hB!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca7506c6-b162-48bd-972b-84ccfbae124b_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!L5hB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca7506c6-b162-48bd-972b-84ccfbae124b_1536x1024.png)
+[![Research Rundown cover for: The Research Rundown | April 2025](https://substackcdn.com/image/fetch/$s_!QT9J!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee5c4599-9c2d-4188-8939-2e6707c32e08_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!QT9J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee5c4599-9c2d-4188-8939-2e6707c32e08_1920x1080.png)
+*Cover for The Research Rundown | April 2025.*
 
 **Dear Readers,**
 
@@ -369,3 +370,13 @@ See you next time.
 
 Varna Sri Raman
 ***Editor, The Research Rundown***
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

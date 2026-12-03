@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-23. Published at [https://varna.substack.com/p/research-rundown-daily-23-september](https://varna.substack.com/p/research-rundown-daily-23-september). This file is a generated copy; the Substack post is the original.*
 
-[![**Alt text:** Research Rundown DAILY cover for 23 September 2026, showing entries declining from availability and eligibility through enrolment, use and benefits received, alongside records on MSME finance, social protection and digital connectivity across South Asia.](https://substackcdn.com/image/fetch/$s_!UJHD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Febb5715f-1a60-4c47-b5d8-b9e0ea007804_1672x941.png)](https://substackcdn.com/image/fetch/$s_!UJHD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Febb5715f-1a60-4c47-b5d8-b9e0ea007804_1672x941.png)
-*Research Rundown Daily 23rd September 2026*
+[![Research Rundown cover for: Research Rundown DAILY - 23 September 2026](https://substackcdn.com/image/fetch/$s_!W_Gw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d74c51d-a5be-4c47-bccb-6a7faca63b7f_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!W_Gw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d74c51d-a5be-4c47-bccb-6a7faca63b7f_1920x1080.png)
+*Cover for Research Rundown DAILY - 23 September 2026.*
 
 ## FIVE THINGS WORTH KNOWING
 
@@ -157,3 +157,13 @@ This one belongs in a future Methods Monday. There is a useful piece to write on
 [Frontiers in Public Health: South Asian health production function](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1866937/full?utm_source=chatgpt.com)
 
 [Share](https://varna.substack.com/p/research-rundown-daily-23-september?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

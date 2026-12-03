@@ -11,7 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-07. Published at [https://varna.substack.com/p/research-rundown-daily-3-october](https://varna.substack.com/p/research-rundown-daily-3-october). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown DAILY cover for 3 October 2026, showing a 25.7 per cent September surge in energy prices alongside a South Asia map and research notes on fuel imports, food prices, fiscal effects and social protection.](https://substackcdn.com/image/fetch/$s_!5Vvx!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71736eaa-dc51-45c0-8142-592483e2a796_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!5Vvx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71736eaa-dc51-45c0-8142-592483e2a796_1536x1024.png)
+[![Research Rundown cover for: Research Rundown DAILY - 3 October 2026](https://substackcdn.com/image/fetch/$s_!3qFF!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfdfc7dc-2c3d-4a86-bf4b-e7814a7c07bd_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!3qFF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfdfc7dc-2c3d-4a86-bf4b-e7814a7c07bd_1920x1080.png)
+*Cover for Research Rundown DAILY - 3 October 2026.*
 
 Energy prices jump again, Pakistan takes mental health into primary care, Sri Lanka keeps its inflation target at 5 per cent, and Nepal’s floods show how quickly a climate disaster becomes a maternal-health crisis.
 
@@ -160,3 +161,13 @@ Jalandhar Pradhan, Soumyanayani Mahali and Tapan Swain, *Does Aging Matter? Mapp
 NITI Aayog, National Workshop on SDG Budgeting, 2 October 2026.
 
 [Share](https://varna.substack.com/p/research-rundown-daily-3-october?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

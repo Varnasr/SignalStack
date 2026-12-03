@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-16. Published at [https://varna.substack.com/p/research-rundown-september-2026](https://varna.substack.com/p/research-rundown-september-2026). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown September 2026 flagship cover, with multiple statistical lines moving in different directions across a faint data grid, reflecting the issue’s examination of employment, wages, poverty, inflation and what improving indicators can tell us about how people are actually living.](https://substackcdn.com/image/fetch/$s_!VAig!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12b796b8-7017-4a50-8a58-fe010669dc67_1672x941.png)](https://substackcdn.com/image/fetch/$s_!VAig!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12b796b8-7017-4a50-8a58-fe010669dc67_1672x941.png)
-*The Research Rundown - September 2026 *
+[![Research Rundown cover for: Research Rundown, September 2026](https://substackcdn.com/image/fetch/$s_!-daG!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb944dcb0-a382-4e2b-a40a-3b03fa955fdc_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!-daG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb944dcb0-a382-4e2b-a40a-3b03fa955fdc_1920x1080.png)
+*Cover for Research Rundown, September 2026.*
 
 ## When the numbers get better
 
@@ -514,3 +514,13 @@ They require more than one number.
 **For readers working with household or labour data in India or elsewhere in South Asia: what measure have you found changes the story most once you put it beside the headline indicator? I would particularly like to see state-level evidence, panel data or work that follows households around a poverty, employment or earnings threshold. If you send me something I use in a future Rundown, I will credit you.**
 
 [Share](https://varna.substack.com/p/research-rundown-september-2026?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

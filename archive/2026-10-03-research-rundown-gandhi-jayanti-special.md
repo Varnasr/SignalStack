@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-03. Published at [https://varna.substack.com/p/research-rundown-gandhi-jayanti-special](https://varna.substack.com/p/research-rundown-gandhi-jayanti-special). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown Gandhi Jayanti Special cover for 2 October 2026, with Gandhi and B. R. Ambedkar above a layered rural Indian scene featuring a village meeting, farmland, a charkha, the Constitution, water infrastructure and solar power, reflecting the essay’s examination of village swaraj, decentralisation and unequal local power.](https://substackcdn.com/image/fetch/$s_!Mrmd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f212b63-7a01-4107-b8fc-e986cea28e9c_1672x941.png)](https://substackcdn.com/image/fetch/$s_!Mrmd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f212b63-7a01-4107-b8fc-e986cea28e9c_1672x941.png)
-*A Research Rundown Special on Gandhi Jayanti 2026*
+[![Research Rundown cover for: Research Rundown | Gandhi Jayanti Special](https://substackcdn.com/image/fetch/$s_!6Dq5!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4d0ac5a-aa94-4e61-8204-b51fa4d1b5ea_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!6Dq5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4d0ac5a-aa94-4e61-8204-b51fa4d1b5ea_1920x1080.png)
+*Cover for Research Rundown | Gandhi Jayanti Special.*
 
 ## The village was never the real question
 

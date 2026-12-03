@@ -11,6 +11,9 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-03-18. Published at [https://varna.substack.com/p/the-research-rundown-march-2026-edition](https://varna.substack.com/p/the-research-rundown-march-2026-edition). This file is a generated copy; the Substack post is the original.*
 
+[![Research Rundown cover for: 🌏 The Research Rundown — March 2026 Edition](https://substackcdn.com/image/fetch/$s_!xlFP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2619fb4-5181-4742-be55-9fbaf88ba683_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!xlFP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2619fb4-5181-4742-be55-9fbaf88ba683_1920x1080.png)
+*Cover for 🌏 The Research Rundown — March 2026 Edition.*
+
 **Dear Readers,**
 
 It has been six months. I owe you an honest note about it.
@@ -233,3 +236,13 @@ See you in May.
 **Varna Sri Raman** *Editor, The Research Rundown*
 
 *If someone forwarded this to you, subscribe at [varna.substack.com](https://varna.substack.com/). And if this edition sparked anything for you, hit reply — I read every response.*
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

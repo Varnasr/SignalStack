@@ -11,7 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-07. Published at [https://varna.substack.com/p/good-read-why-economists-dont-listen](https://varna.substack.com/p/good-read-why-economists-dont-listen). This file is a generated copy; the Substack post is the original.*
 
-For our new series Good Reads, I’d like to begin with this beautiful article:[![Research Rundown Good Reads cover for Vijayendra Rao’s “Why Economists Don’t Listen,” with books labelled People, Experience, Evidence and Better Questions alongside field notes, charts and research materials in a textured cream, teal, rust and ochre editorial style.](https://substackcdn.com/image/fetch/$s_!fNOu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fddda19d5-d302-4c75-812b-bc59599506bc_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!fNOu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fddda19d5-d302-4c75-812b-bc59599506bc_1536x1024.png)
+For our new series Good Reads, I’d like to begin with this beautiful article:[![Research Rundown cover for: Good Reads #1 - Why Economists Don’t Listen: Tales From an Anthropology Spy in Economic](https://substackcdn.com/image/fetch/$s_!FylR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51295780-0156-42db-951a-748472087b2a_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!FylR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51295780-0156-42db-951a-748472087b2a_1920x1080.png)
+*Cover for Good Reads #1 - Why Economists Don’t Listen: Tales From an Anthropology Spy in Economic.*
 
 Link: [indevelopmentmag.com/why-economists-dont-listen/](https://indevelopmentmag.com/why-economists-dont-listen/?utm_source=chatgpt.com)
 

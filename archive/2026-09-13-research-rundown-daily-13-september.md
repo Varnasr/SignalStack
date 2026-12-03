@@ -11,7 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-13. Published at [https://varna.substack.com/p/research-rundown-daily-13-september](https://varna.substack.com/p/research-rundown-daily-13-september). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown DAILY cover for 13 September 2026, showing the New Delhi BRICS declaration connected to working files on development finance, agriculture, public health and infrastructure, representing the shift from summit commitments to implementation.](https://substackcdn.com/image/fetch/$s_!hoUw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42d6484a-18e0-418b-9aaa-736f4864060f_1672x941.png)](https://substackcdn.com/image/fetch/$s_!hoUw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42d6484a-18e0-418b-9aaa-736f4864060f_1672x941.png)
+[![Research Rundown cover for: Research Rundown DAILY - 13 September 2026](https://substackcdn.com/image/fetch/$s_!f2zN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F625925b4-e819-4ab8-881a-30eb58c328d3_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!f2zN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F625925b4-e819-4ab8-881a-30eb58c328d3_1920x1080.png)
+*Cover for Research Rundown DAILY - 13 September 2026.*
 
 ## five things worth knowing
 
@@ -152,3 +153,13 @@ This would make a good future Methods Monday: how to measure institutional imple
 [Share](https://varna.substack.com/p/research-rundown-daily-13-september?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
 ##
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-25. Published at [https://varna.substack.com/p/good-reads-10-when-using-a-service](https://varna.substack.com/p/good-reads-10-when-using-a-service). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown Good Reads #10 cover for “When using a service is not the same as benefiting from it,” showing maternity and child-health records alongside an evaluation ledger in which entries diminish from eligibility and receipt through use to benefit, illustrating the gap between programme take-up and final health outcomes.](https://substackcdn.com/image/fetch/$s_!joqc!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10152eed-8192-4c21-9269-f7e310e1c0e9_1672x941.png)](https://substackcdn.com/image/fetch/$s_!joqc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10152eed-8192-4c21-9269-f7e310e1c0e9_1672x941.png)
-*Good Reads #10 on 24th September, 2026*
+[![Research Rundown cover for: Good Reads #10: When using a service is not the same as benefiting from it](https://substackcdn.com/image/fetch/$s_!lRY3!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c987b05-293c-482e-a36c-9fcf1f127ce0_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!lRY3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c987b05-293c-482e-a36c-9fcf1f127ce0_1920x1080.png)
+*Cover for Good Reads #10: When using a service is not the same as benefiting from it.*
 
 *Tamil Nadu’s maternity benefit programme appears to have changed how women use health services. A new study finds something more difficult: those changes did not translate into measurable improvements in children’s nutritional outcomes.*
 
