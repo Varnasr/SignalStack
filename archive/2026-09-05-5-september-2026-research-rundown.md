@@ -11,7 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-05. Published at [https://varna.substack.com/p/5-september-2026-research-rundown](https://varna.substack.com/p/5-september-2026-research-rundown). This file is a generated copy; the Substack post is the original.*
 
-[![image](https://substackcdn.com/image/fetch/$s_!L9FQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F249a945c-de1e-448e-9821-959d8c67cd6f_1983x793.png)](https://substackcdn.com/image/fetch/$s_!L9FQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F249a945c-de1e-448e-9821-959d8c67cd6f_1983x793.png)
+[![Research Rundown cover for: 5 September 2026 Research Rundown | DAILY](https://substackcdn.com/image/fetch/$s_!qzpK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d5790d7-1466-4024-840d-07e7b70cdbd9_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!qzpK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d5790d7-1466-4024-840d-07e7b70cdbd9_1920x1080.png)
+*Cover for 5 September 2026 Research Rundown | DAILY.*
 
 ## FIVE THINGS WORTH KNOWING
 
@@ -149,3 +150,13 @@ Supreme Court judgment on NCTE Performance Appraisal Reports, 3 September 2026.
 
 Indian Express report on the NCTE judgment, 4 September 2026.
 [https://indianexpress.com/article/legal-news/supreme-court-upholds-ncte-notice-seeking-appraisal-reports-from-teachers-education-institutes-10862404/](https://indianexpress.com/article/legal-news/supreme-court-upholds-ncte-notice-seeking-appraisal-reports-from-teachers-education-institutes-10862404/)
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

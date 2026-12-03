@@ -11,7 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-20. Published at [https://varna.substack.com/p/research-rundown-daily-19-september](https://varna.substack.com/p/research-rundown-daily-19-september). This file is a generated copy; the Substack post is the original.*
 
-[![**Alt text:** Research Rundown DAILY cover for 19 September 2026, showing an India climate-extremes map and regional rainfall records, with longer dry spells and more intense one-day rainfall illustrating how similar seasonal totals can conceal different climate risks.](https://substackcdn.com/image/fetch/$s_!XR0k!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcdf6231d-e0da-4b8f-b6d2-254774d50aec_1672x941.png)](https://substackcdn.com/image/fetch/$s_!XR0k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcdf6231d-e0da-4b8f-b6d2-254774d50aec_1672x941.png)
+[![Research Rundown cover for: Research Rundown DAILY - 19 September 2026](https://substackcdn.com/image/fetch/$s_!FMvK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58ec5416-babe-4485-b8ed-3ccfe570f675_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!FMvK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58ec5416-babe-4485-b8ed-3ccfe570f675_1920x1080.png)
+*Cover for Research Rundown DAILY - 19 September 2026.*
 
 ## FIVE THINGS WORTH KNOWING
 
@@ -150,3 +151,13 @@ This is worth carrying into a future Methods Monday on matching climate exposure
 [Share](https://varna.substack.com/p/research-rundown-daily-19-september?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
 ##
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-27. Published at [https://varna.substack.com/p/good-reads-11-what-happens-when-south](https://varna.substack.com/p/good-reads-11-what-happens-when-south). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown Good Reads #11 cover for “What happens when South Asia has fewer children to educate?”, showing an old classroom desk, books and pencils beside a map of South Asia and a chalkboard chart depicting the projected decline in the region’s population of children under 15 from 420 million in 2024 to 352 million in 2050.](https://substackcdn.com/image/fetch/$s_!sgnW!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7b89fd2-8657-41c8-83cc-ee1cdf831fdc_1672x941.png)](https://substackcdn.com/image/fetch/$s_!sgnW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7b89fd2-8657-41c8-83cc-ee1cdf831fdc_1672x941.png)
-*Good Reads 11# on 27th September 2026 *
+[![Research Rundown cover for: Good Reads #11: What happens when South Asia has fewer children to educate?](https://substackcdn.com/image/fetch/$s_!Ga3x!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa053dcd-d4ca-412e-a75d-c68ac06fdecb_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!Ga3x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa053dcd-d4ca-412e-a75d-c68ac06fdecb_1920x1080.png)
+*Cover for Good Reads #11: What happens when South Asia has fewer children to educate?.*
 
 For most of the past several decades, the education problem in South Asia has been framed around expansion.
 

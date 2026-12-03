@@ -11,6 +11,9 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-07-08. Published at [https://varna.substack.com/p/the-research-rundown-july-2026](https://varna.substack.com/p/the-research-rundown-july-2026). This file is a generated copy; the Substack post is the original.*
 
+[![Research Rundown cover for: 🌏 The Research Rundown: July 2026](https://substackcdn.com/image/fetch/$s_!mkg1!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10f75ae0-0cd3-45e7-822c-71e935ec2d95_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!mkg1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10f75ae0-0cd3-45e7-822c-71e935ec2d95_1920x1080.png)
+*Cover for 🌏 The Research Rundown: July 2026.*
+
 **Dear** **Readers**,
 
 Two enumerators may come to your door this summer. One is revising the electoral roll and deciding whether your name stays on the list that lets you vote. The other is listing your house for the Census that will redraw constituencies and reset welfare targets for the next decade.
@@ -153,3 +156,13 @@ Meanwhile, a Member of Parliament has proposed renaming Delhi to Indraprastha. O
 *— Varna*
 
 *P.S. If your name vanished from a draft roll this year, the claims window is real, and it works more often than the internet suggests. File the claim. Do not take the list’s word for your own existence.*
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

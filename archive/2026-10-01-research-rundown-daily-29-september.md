@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-01. Published at [https://varna.substack.com/p/research-rundown-daily-29-september](https://varna.substack.com/p/research-rundown-daily-29-september). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown DAILY cover for 29 September 2026, showing a rainfall chart comparing 66.5 mm with the 7.6 mm norm, a map of northern India and Nepal marked by floodwater, and a household survey sheet tracking work loss, schooling, migration, debt and recovery support.](https://substackcdn.com/image/fetch/$s_!mVZC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e268ae0-c18a-4d01-8570-6718040a9f6b_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!mVZC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e268ae0-c18a-4d01-8570-6718040a9f6b_1536x1024.png)
-*Research Rundown Daily for 29th September, 2026*
+[![Research Rundown cover for: Research Rundown DAILY 29 September 2026](https://substackcdn.com/image/fetch/$s_!xhei!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F313577c8-1c9c-4bf2-a6d0-28b86a79b9bc_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!xhei!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F313577c8-1c9c-4bf2-a6d0-28b86a79b9bc_1920x1080.png)
+*Cover for Research Rundown DAILY 29 September 2026.*
 
 Floods expose the distance between climate risk and preparedness, a Pakistan study asks what happens when women lose cash transfers, and new work puts numbers on food lost before it reaches the market.
 
@@ -141,3 +141,13 @@ WIPO, *Global Innovation Index 2026*. [2026 results](https://www.wipo.int/web-pu
 Blanchard, Leigh and Mishra, *Ratings, Debt, and Deficits: An Exploration*, IMF Working Paper 2026/195. [IMF working paper](https://www.imf.org/en/publications/wp/issues/2026/09/18/ratings-debt-and-deficits-an-exploration-579729?utm_source=chatgpt.com)
 
 [Share](https://varna.substack.com/p/research-rundown-daily-29-september?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

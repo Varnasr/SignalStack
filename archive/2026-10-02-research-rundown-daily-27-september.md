@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-02. Published at [https://varna.substack.com/p/research-rundown-daily-27-september](https://varna.substack.com/p/research-rundown-daily-27-september). This file is a generated copy; the Substack post is the original.*
 
-[![Housing finance in Bangladesh, child development in Pakistan, clean cooking in India and the growing weight of debt servicing. ](https://substackcdn.com/image/fetch/$s_!jWcK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ed2ed34-fe04-4275-b3bf-bdb0f3503194_1672x941.png)](https://substackcdn.com/image/fetch/$s_!jWcK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ed2ed34-fe04-4275-b3bf-bdb0f3503194_1672x941.png)
-*Research Rundown 27th September 2026*
+[![Research Rundown cover for: Research Rundown DAILY | 27 September 2026](https://substackcdn.com/image/fetch/$s_!YpGF!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F140a76ad-62f7-4d6c-af89-088def9ade3c_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!YpGF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F140a76ad-62f7-4d6c-af89-088def9ade3c_1920x1080.png)
+*Cover for Research Rundown DAILY | 27 September 2026.*
 
 *Today’s evidence asks a familiar question: what changes when policy reaches households that conventional systems have left out?*
 
@@ -153,3 +153,13 @@ That is usually where the development question becomes more interesting.
 [Share](https://varna.substack.com/p/research-rundown-daily-27-september?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
 ---
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

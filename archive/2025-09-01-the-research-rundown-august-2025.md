@@ -11,6 +11,9 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2025-09-01. Published at [https://varna.substack.com/p/the-research-rundown-august-2025](https://varna.substack.com/p/the-research-rundown-august-2025). This file is a generated copy; the Substack post is the original.*
 
+[![Research Rundown cover for: 🌏 The Research Rundown - August 2025 Edition (erm... in September)](https://substackcdn.com/image/fetch/$s_!tWEM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc11b5d7c-669e-4b6b-9856-4fcd9b0211ad_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!tWEM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc11b5d7c-669e-4b6b-9856-4fcd9b0211ad_1920x1080.png)
+*Cover for 🌏 The Research Rundown - August 2025 Edition (erm... in September).*
+
 Dear Readers,
 
 Welcome back to another edition where we dive deep into the messy, beautiful, and occasionally infuriating world of development research. This month, I'm particularly fired up about something I've been thinking about since reviewing Karl Kapp's work on microlearning: **Are we designing development interventions in the same way we create compelling learning experiences?**
@@ -338,3 +341,13 @@ Time to get microlearning.
 **P.S.** Still accepting nominations for the best development economics Twitter/X/X account. The bar is surprisingly low—anyone who tweets actual research findings rather than conference photos automatically qualifies.
 
 Thanks for reading The Research Rundown! Subscribe for free to receive new posts and support my work.
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

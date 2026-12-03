@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-17. Published at [https://varna.substack.com/p/research-rundown-daily-16-september](https://varna.substack.com/p/research-rundown-daily-16-september). This file is a generated copy; the Substack post is the original.*
 
-[![**Alt text:** Research Rundown DAILY cover for 16 September 2026, showing a worker’s time-and-wage register with working hours fading as temperatures rise, alongside a map of Dhaka and household expenses, illustrating how extreme heat can reduce working time and income.](https://substackcdn.com/image/fetch/$s_!_HBW!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35d89ae7-e869-4e20-a7ec-eba2b471ecd2_1672x941.png)](https://substackcdn.com/image/fetch/$s_!_HBW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35d89ae7-e869-4e20-a7ec-eba2b471ecd2_1672x941.png)
-*Research Rundown DAILY - 16 September 2026*
+[![Research Rundown cover for: Research Rundown DAILY - 16 September](https://substackcdn.com/image/fetch/$s_!_Csd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7b60088-d86a-488b-b9f8-3ce18263fa84_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!_Csd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7b60088-d86a-488b-b9f8-3ce18263fa84_1920x1080.png)
+*Cover for Research Rundown DAILY - 16 September.*
 
 ## FIVE THINGS WORTH KNOWING
 
@@ -163,3 +163,13 @@ This belongs on the list for a future Methods Monday: how to measure labour-prod
 [Share](https://varna.substack.com/p/research-rundown-daily-16-september?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
 ---
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

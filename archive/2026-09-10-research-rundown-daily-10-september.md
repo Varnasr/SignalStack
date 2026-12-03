@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-10. Published at [https://varna.substack.com/p/research-rundown-daily-10-september](https://varna.substack.com/p/research-rundown-daily-10-september). This file is a generated copy; the Substack post is the original.*
 
-[![Alt text: Research Rundown DAILY cover for 10 September 2026, showing a reconstruction assessment ledger, river-risk map, bridge sketch and planning tools on textured cream paper, reflecting the issue’s focus on climate-resilient rebuilding after Nepal’s floods.](https://substackcdn.com/image/fetch/$s_!g4bm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb88b33d-e815-4dae-a905-9488b6663026_1672x941.png)](https://substackcdn.com/image/fetch/$s_!g4bm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb88b33d-e815-4dae-a905-9488b6663026_1672x941.png)
-*Research Rundown Daily - 10th September 2026*
+[![Research Rundown cover for: Research Rundown DAILY - 10 September 2026](https://substackcdn.com/image/fetch/$s_!mYNQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfba8850-a149-4da3-9d66-4dcd26d48a5d_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!mYNQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfba8850-a149-4da3-9d66-4dcd26d48a5d_1920x1080.png)
+*Cover for Research Rundown DAILY - 10 September 2026.*
 
 ## five things worth knowing
 
@@ -141,3 +141,13 @@ Nepal’s assessment gives researchers an unusually concrete case for examining 
 [World Development: Inequality and social unrest in India](https://www.sciencedirect.com/science/article/pii/S0305750X26001075?utm_source=chatgpt.com)
 
 ##
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

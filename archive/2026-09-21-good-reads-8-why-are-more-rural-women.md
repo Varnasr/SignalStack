@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-21. Published at [https://varna.substack.com/p/good-reads-8-why-are-more-rural-women](https://varna.substack.com/p/good-reads-8-why-are-more-rural-women). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown Good Reads #8 cover, dated 20 September 2026. The title asks, “Why are more rural women working?” Beside it is a muted editorial collage of two rural women working in a field, a small line chart showing rising female rural employment, and paper-texture elements in cream, rust, ochre and dark teal.](https://substackcdn.com/image/fetch/$s_!RcTY!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F56fce0aa-ca37-45ca-916f-7d65cb3e8177_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!RcTY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F56fce0aa-ca37-45ca-916f-7d65cb3e8177_1536x1024.png)
-*Good Reads #8 on 20th September, 2026*
+[![Research Rundown cover for: Good Reads #8: Why are more rural women working?](https://substackcdn.com/image/fetch/$s_!hxMG!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d2ba5fa-f6f3-420c-93be-768aac084b27_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!hxMG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d2ba5fa-f6f3-420c-93be-768aac084b27_1920x1080.png)
+*Cover for Good Reads #8: Why are more rural women working?.*
 
 One of the largest changes in India’s labour market over the past decade has happened among rural women.
 

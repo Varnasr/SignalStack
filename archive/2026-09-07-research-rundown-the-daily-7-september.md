@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-07. Published at [https://varna.substack.com/p/research-rundown-the-daily-7-september](https://varna.substack.com/p/research-rundown-the-daily-7-september). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown DAILY cover for 7 September 2026, styled as a textured editorial research desk with reports, field notes, charts and a map of South Asia in muted teal, rust and ochre.](https://substackcdn.com/image/fetch/$s_!JpiX!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a88ee48-177c-443b-b9a7-3ea9e9346fd0_1672x941.png)](https://substackcdn.com/image/fetch/$s_!JpiX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a88ee48-177c-443b-b9a7-3ea9e9346fd0_1672x941.png)
-*The Research Rundown Daily - 7th September 2026*
+[![Research Rundown cover for: Research Rundown: The Daily 7 September 2026](https://substackcdn.com/image/fetch/$s_!YTzU!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F89e3d1fd-d082-460a-810b-a9e40f54712d_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!YTzU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F89e3d1fd-d082-460a-810b-a9e40f54712d_1920x1080.png)
+*Cover for Research Rundown: The Daily 7 September 2026.*
 
 ## Five things worth knowing
 
@@ -124,3 +124,13 @@ There is also a measurement warning. Years of schooling are comparatively easy t
 [Radio Pakistan: US$3 billion Eurobond](https://radio.gov.pk/03-09-2026/pakistan-issues-three-billion-dollar-bond?utm_source=chatgpt.com)
 [IIED: heat stress and informal workers in Dhaka](https://www.iied.org/22755iied?utm_source=chatgpt.com)
 [Press Information Bureau: Ministry of Health releases](https://www.pib.gov.in/newsite/pmreleases.aspx?lang=2&mincode=31.&reg=48&utm_source=chatgpt.com)
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

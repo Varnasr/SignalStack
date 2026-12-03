@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-07. Published at [https://varna.substack.com/p/good-reads-13-when-women-lead-girls](https://varna.substack.com/p/good-reads-13-when-women-lead-girls). This file is a generated copy; the Substack post is the original.*
 
-[![image](https://substackcdn.com/image/fetch/$s_!04Rz!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F48702b71-f911-4394-8651-0ea7d41e44b4_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!04Rz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F48702b71-f911-4394-8651-0ea7d41e44b4_1536x1024.png)
-*Research Rundown 4 October, 2026*
+[![Research Rundown cover for: Good Reads #13 | When women lead, girls marry later. But there is a catch.](https://substackcdn.com/image/fetch/$s_!d4e0!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8afa2fcc-e241-4295-a296-e3dc4f4517a9_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!d4e0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8afa2fcc-e241-4295-a296-e3dc4f4517a9_1920x1080.png)
+*Cover for Good Reads #13 | When women lead, girls marry later. But there is a catch..*
 
 A new study of women’s political representation in rural India finds that women leaders can delay marriage by improving young women’s labour-market opportunities. In more patriarchal settings, families appear to pay a price for that delay.
 

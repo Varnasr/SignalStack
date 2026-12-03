@@ -11,7 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-12. Published at [https://varna.substack.com/p/good-reads-3-what-comes-after-industrialisation](https://varna.substack.com/p/good-reads-3-what-comes-after-industrialisation). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown Good Reads cover for “Rethinking Development,” with signposts pointing toward manufacturing, services and jobs, set against construction cranes, charts, books and a map of Asia in a textured cream, teal, rust and ochre editorial style.](https://substackcdn.com/image/fetch/$s_!HDUk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0b44dba-f963-4820-9035-b52637c251e5_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!HDUk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0b44dba-f963-4820-9035-b52637c251e5_1536x1024.png)
+[![Research Rundown cover for: Good Reads #3: What comes after industrialisation?](https://substackcdn.com/image/fetch/$s_!BeW7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc364f401-1303-433f-a58f-771845cc8d89_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!BeW7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc364f401-1303-433f-a58f-771845cc8d89_1920x1080.png)
+*Cover for Good Reads #3: What comes after industrialisation?.*
 
 For much of development economics, the route from poverty to prosperity had a familiar shape. Workers moved out of low-productivity agriculture, manufacturing expanded, productivity rose, and economies became richer. East Asia supplied the most persuasive examples.
 

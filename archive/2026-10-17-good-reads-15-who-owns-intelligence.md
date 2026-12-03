@@ -11,6 +11,9 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-17. Published at [https://varna.substack.com/p/good-reads-15-who-owns-intelligence](https://varna.substack.com/p/good-reads-15-who-owns-intelligence). This file is a generated copy; the Substack post is the original.*
 
+[![Research Rundown cover for: Good Reads #15 | Who owns intelligence? Arundhati Roy on AI and extraction](https://substackcdn.com/image/fetch/$s_!lupN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b6cb419-f9c1-43b4-8e08-2cad8ced7c52_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!lupN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b6cb419-f9c1-43b4-8e08-2cad8ced7c52_1920x1080.png)
+*Cover for Good Reads #15 | Who owns intelligence? Arundhati Roy on AI and extraction.*
+
 Arundhati Roy begins her new essay with a small irritation that many writers will recognise. Artificial intelligence has made even the ordinary habits of writing suspect. A familiar turn of phrase, an unusual sentence or a particular punctuation mark may now be interpreted as evidence that a machine produced the text. For a novelist who has spent decades developing a distinctive voice, this is an unsettling prospect.
 
 By the end of *Apocalypse Now and Then*, published in EQUATOR on 15 October, Roy has moved considerably further. She believes artificial intelligence threatens the relationship between human beings and language, transfers the accumulated knowledge of civilisation into corporate hands, and may eventually make human labour and thought dispensable.

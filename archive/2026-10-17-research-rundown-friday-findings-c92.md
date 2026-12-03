@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-17. Published at [https://varna.substack.com/p/research-rundown-friday-findings-c92](https://varna.substack.com/p/research-rundown-friday-findings-c92). This file is a generated copy; the Substack post is the original.*
 
-[![image](https://substackcdn.com/image/fetch/$s_!Xgo5!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbafb5b9f-3fb3-45fe-a465-2de4356213f0_1672x941.png)](https://substackcdn.com/image/fetch/$s_!Xgo5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbafb5b9f-3fb3-45fe-a465-2de4356213f0_1672x941.png)
-*Friday Findings October 9 2026*
+[![Research Rundown cover for: Research Rundown | Friday Findings | 9 October 2026](https://substackcdn.com/image/fetch/$s_!UVbb!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feacddeb0-8a21-49db-babd-582bc3ee2e96_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!UVbb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feacddeb0-8a21-49db-babd-582bc3ee2e96_1920x1080.png)
+*Cover for Research Rundown | Friday Findings | 9 October 2026.*
 
 This week's papers examine several familiar assumptions in development policy. An increase in rural nonfarm employment may coexist with persistent labour-market segmentation. Training women entrepreneurs can improve their access to corporate procurement, although previous experience influences who secures contracts. Even brief delays on educational platforms appear to affect learning.
 

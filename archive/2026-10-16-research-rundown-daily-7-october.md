@@ -11,7 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-16. Published at [https://varna.substack.com/p/research-rundown-daily-7-october](https://varna.substack.com/p/research-rundown-daily-7-october). This file is a generated copy; the Substack post is the original.*
 
-[![image](https://substackcdn.com/image/fetch/$s_!Knq7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14814adf-3f18-4146-9cc7-5771ab6ba6bd_1672x941.png)](https://substackcdn.com/image/fetch/$s_!Knq7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14814adf-3f18-4146-9cc7-5771ab6ba6bd_1672x941.png)
+[![Research Rundown cover for: Research Rundown | Daily | 7 October 2026](https://substackcdn.com/image/fetch/$s_!Du-u!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4c8a82b-9177-4190-8e97-326a8a4b5ce7_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!Du-u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4c8a82b-9177-4190-8e97-326a8a4b5ce7_1920x1080.png)
+*Cover for Research Rundown | Daily | 7 October 2026.*
 
 India’s statistical system is beginning to account for resources and activities that conventional economic indicators have historically captured inadequately. On 7 October, the Ministry of Statistics and Programme Implementation released a new strategy for environmental-economic accounting covering 2026–2030. A national household travel survey published two days earlier provides detailed information about commuting patterns, including substantial differences between men and women. Developments in banking oversight, healthcare regulation and rural water supply raise further questions about the quality of administrative information and its usefulness for public policy.
 
@@ -235,3 +236,13 @@ The methodological questions concern definitions, coverage, accuracy and interpr
 4.  Ministry of Health and Family Welfare. 2026. [National Commission for Allied and Healthcare Professions: Regulatory Measures](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320314&lang=1&reg=3). Released 7 October 2026.
 5.  Ministry of Jal Shakti. 2026. [Regional Review of Jal Jeevan Mission 2.0](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2320327&lang=2&reg=48). Released 7 October 2026.
 6.  Jain, Anoop, Rockli Kim, and S. V. Subramanian. 2026. [Association Between Community Toilet Deprivation and Depression Among Older Adults in India](https://doi.org/10.1007/s11357-026-02537-9). *GeroScience*. Published 7 October 2026.
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

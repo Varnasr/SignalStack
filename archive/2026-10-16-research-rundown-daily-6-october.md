@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-16. Published at [https://varna.substack.com/p/research-rundown-daily-6-october](https://varna.substack.com/p/research-rundown-daily-6-october). This file is a generated copy; the Substack post is the original.*
 
-[![image](https://substackcdn.com/image/fetch/$s_!J4Ip!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5163784b-74ec-41d6-92d2-ec61bb1c82d7_1672x941.png)](https://substackcdn.com/image/fetch/$s_!J4Ip!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5163784b-74ec-41d6-92d2-ec61bb1c82d7_1672x941.png)
-*Research Rundown Daily 6 October 2026*
+[![Research Rundown cover for: Research Rundown | Daily | 6 October 2026](https://substackcdn.com/image/fetch/$s_!N0_M!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18364d5-3212-430f-9594-bdd6f3f4bb28_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!N0_M!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18364d5-3212-430f-9594-bdd6f3f4bb28_1920x1080.png)
+*Cover for Research Rundown | Daily | 6 October 2026.*
 
 The World Bank released its latest South Asia economic outlook on 6 October, alongside country updates that reveal substantial differences in economic performance across the region. India also announced changes to its statistical system, while new administrative figures raised familiar questions about how public healthcare access should be measured.
 
@@ -171,3 +171,13 @@ Better measurement begins with identifying the question each indicator can answe
 5.  Ministry of Health and Family Welfare. 2026. [eSanjeevani Teleconsultation Statistics](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319427&lang=1&reg=3). Released 6 October.
 6.  Ahamad, Vasim, Rahul Rahul, Ram B. Bhagat, and T. V. Sekher. 2026. [The Influence of Migration Status on Perceived Discrimination Among Older Adults in India: A Nationwide Cross-Sectional Study](https://doi.org/10.1186/s12889-026-29800-0). *BMC Public Health*. Published 5 October.
 7.  Ministry of Skill Development and Entrepreneurship. 2026. [Preparations for NAVYA 2.0](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320163&lang=2&reg=48). Released 6 October.
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-08. Published at [https://varna.substack.com/p/research-rundown-daily-7-september](https://varna.substack.com/p/research-rundown-daily-7-september). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown DAILY cover for 8 September 2026, featuring layered South Asian maps, food-safety records, social-protection data, literacy figures and disaster-reconstruction estimates in a textured cream, teal, rust and ochre editorial collage.](https://substackcdn.com/image/fetch/$s_!4p6X!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd3f9aac-ddac-4634-b8cd-91b006b1604f_1672x941.png)](https://substackcdn.com/image/fetch/$s_!4p6X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd3f9aac-ddac-4634-b8cd-91b006b1604f_1672x941.png)
-*The Research Rundown 8th September 2026*
+[![Research Rundown cover for: Research Rundown DAILY - 8 September 2026](https://substackcdn.com/image/fetch/$s_!Ucfo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43408718-e3b2-465e-b8fe-9bbec9362173_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!Ucfo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43408718-e3b2-465e-b8fe-9bbec9362173_1920x1080.png)
+*Cover for Research Rundown DAILY - 8 September 2026.*
 
 ## FIVE THINGS WORTH KNOWING
 
@@ -101,3 +101,13 @@ Infrastructure creates its own exposure. A hydropower project places workers, tu
 This also complicates attribution. The immediate physical cause of an individual disaster can remain uncertain while the policy conclusion is already clear: historical hazard distributions are becoming less reliable guides to future risk in a warming mountain system.
 
 For South Asia, that is a planning problem before it is a climate-finance slogan.
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.

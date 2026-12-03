@@ -11,6 +11,9 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-05-08. Published at [https://varna.substack.com/p/the-research-rundown-may-2026](https://varna.substack.com/p/the-research-rundown-may-2026). This file is a generated copy; the Substack post is the original.*
 
+[![Research Rundown cover for: 🌏 The Research Rundown | May 2026](https://substackcdn.com/image/fetch/$s_!QrjO!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f341db3-eded-473d-ba11-bee553624d80_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!QrjO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f341db3-eded-473d-ba11-bee553624d80_1920x1080.png)
+*Cover for 🌏 The Research Rundown | May 2026.*
+
 **Dear Readers,**
 
 The May 4 election results have consumed every column inch available, and with good reason - West Bengal and Tamil Nadu, in particular, will be studied for years. But development research moves regardless of election cycles, and this month produced some of the most consequential reporting on climate, labour, and welfare measurement that I have seen in a while.
@@ -162,3 +165,13 @@ Indian politics always finds new levels.
 *You are reading the Research Rundown, a bi-monthly newsletter on development research and practice from Varna Sri Raman. Subscribe at [varna.substack.com](https://varna.substack.com/). If this was useful, the best thing you can do is send it to someone who would find it equally useful.*
 
 ---
+
+## FROM MY OWN WORK
+
+Three of my projects deal with elections, representation and public policy.
+
+[Off the Roll](https://offtheroll.in), research by ImpactMojo, counts the names left off India’s electoral rolls in the Special Intensive Revision, by state and constituency, with downloadable data and a help page.
+
+[House of the People](https://delimit.in), also from ImpactMojo, shows how India’s seats in Parliament are shared among states and what the delimitation bills would change, with a seat calculator.
+
+Policy Grounds is my publication of long-form, evidence-based essays on Indian public policy.
