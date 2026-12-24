@@ -1,7 +1,7 @@
 ---
 title: "Friday Findings | 18 September 2026"
 date: 2026-09-18
-type: other
+type: friday findings
 url: https://varna.substack.com/p/friday-findings-18-september-2026
 subtitle: "Financial outcomes, hidden urban pollution, Nepal’s federalism baseline, and the design gaps in Bangladesh’s safety nets and garment transition."
 source: varna.substack.com, fetched by scripts/sync_substack.py

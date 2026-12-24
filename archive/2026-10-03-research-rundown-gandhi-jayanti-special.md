@@ -1,7 +1,7 @@
 ---
 title: "Research Rundown | Gandhi Jayanti Special"
 date: 2026-10-03
-type: edition
+type: special
 url: https://varna.substack.com/p/research-rundown-gandhi-jayanti-special
 subtitle: "Gandhi imagined power moving towards self-governing villages. Ambedkar asked what happens when a village itself is unequal. Nearly eighty years later, development policy is still wrestling with both."
 source: varna.substack.com, fetched by scripts/sync_substack.py

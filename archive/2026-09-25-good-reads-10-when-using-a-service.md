@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #10: When using a service is not the same as benefiting from it"
 date: 2026-09-25
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-10-when-using-a-service
 subtitle: "Tamil Nadu’s maternity benefit programme changed how women used health services. A new study asks why those changes did not show up in children’s nutritional outcomes."
 source: varna.substack.com, fetched by scripts/sync_substack.py

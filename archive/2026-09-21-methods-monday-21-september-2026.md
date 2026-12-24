@@ -1,7 +1,7 @@
 ---
 title: "Methods Monday | 21 September 2026"
 date: 2026-09-21
-type: other
+type: methods monday
 url: https://varna.substack.com/p/methods-monday-21-september-2026
 subtitle: "Voice responses, SMS contact, rooftop sampling and small-area estimation, and where each method shifts survey error."
 source: varna.substack.com, fetched by scripts/sync_substack.py

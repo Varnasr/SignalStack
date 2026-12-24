@@ -78,7 +78,7 @@ label.
 
 ## Testing
 
-`.github/workflows/tests.yml` runs `python -m pytest tests/` (34 tests) and
+`.github/workflows/tests.yml` runs `python -m pytest tests/` and
 `build_companions.py --check` on pull requests and pushes to main.
 `lint-content.yml` runs markdownlint, cspell and lychee over hand-written
 Markdown; `archive/` and the generated companions are excluded from all three
@@ -101,6 +101,14 @@ scheduled run on 2026-10-02 did not reproduce from the agent sandbox with
 either User-Agent; whether the browser User-Agent gets past it on GitHub's
 runners is known only after a run there, and the workflow's first step now
 prints the status Substack gives that runner.
+
+The sync also writes the size of the archive, its series counts, the latest
+post and the latest main edition into `README.md` and `index.html`, between
+`<!-- archive-... -->` markers. Until 24 December 2026 those were typed by hand
+and both still said 13 posts when the archive held 60. A test compares them with
+`archive/`. `classify()` names the newsletter's own series (Daily, Friday
+Findings, Methods Monday, Good Reads, holiday specials); before that date Friday
+Findings was filed as a main edition. A new series needs a row in `SERIES`.
 
 ## Design references
 

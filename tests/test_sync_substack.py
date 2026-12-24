@@ -149,12 +149,22 @@ def _archived(tmp, name, title, day):
         f'subtitle: ""\nsource: test\n---\n\n# {title}\n\n## Research praxis\n', encoding="utf-8")
 
 
+def _site(tmp):
+    """A folder with an archive/ and the two pages build_indexes() fills."""
+    (tmp / "archive").mkdir()
+    (tmp / "README.md").write_text("<!-- archive-count --><!-- /archive-count -->", encoding="utf-8")
+    (tmp / "index.html").write_text("".join(f"<!-- {n} --><!-- /{n} -->" for n in (
+        "archive-total", "archive-summary", "archive-latest")), encoding="utf-8")
+    return tmp / "archive"
+
+
 def _post(slug, day, title):
     return {"slug": slug, "post_date": f"{day}T06:00:00.000Z", "title": title,
             "canonical_url": f"https://varna.substack.com/p/{slug}", "subtitle": ""}
 
 
 def test_a_partial_listing_keeps_every_archived_post_in_the_index(monkeypatch, tmp_path):
+    root, tmp_path = tmp_path, _site(tmp_path)
     monkeypatch.setattr(sync, "ARCHIVE", tmp_path)
     _archived(tmp_path, "2026-08-01-old-one.md", "Research Rundown | August", "2026-08-01")
     _archived(tmp_path, "2026-07-01-old-two.md", "Research Rundown | July", "2026-07-01")
@@ -166,6 +176,8 @@ def test_a_partial_listing_keeps_every_archived_post_in_the_index(monkeypatch, t
         assert name in readme
     assert readme.index("2026-09-01") < readme.index("2026-08-01") < readme.index("2026-07-01")
     assert "3 posts" in readme
+    assert "All 3 posts, July 2026 to September 2026" in (root / "README.md").read_text(encoding="utf-8")
+    assert "3 main editions" in (root / "index.html").read_text(encoding="utf-8")
 
 
 def test_dry_run_writes_nothing(monkeypatch, tmp_path):
@@ -176,3 +188,31 @@ def test_dry_run_writes_nothing(monkeypatch, tmp_path):
     monkeypatch.setattr(sync, "fetch_json", lambda url: {"body_html": "<p>x</p>"})
     assert sync.main(["--dry-run"]) == 0
     assert {p.name: p.read_bytes() for p in tmp_path.iterdir()} == before
+
+
+def test_every_series_is_recognised_by_its_title():
+    cases = {
+        "Research Rundown | Friday Findings | 11 December 2026": "friday findings",
+        "Friday Findings | 11 September 2026": "friday findings",
+        "Research Rundown | Christmas and New Year Special": "special",
+        "Methods Monday | 21 December 2026": "methods monday",
+        "Good Reads #18 | Young women in India lose study time to housework": "good reads",
+        "Research Rundown DAILY 9 September 2026": "daily",
+        "The Research Rundown | June 2025": "edition",
+    }
+    assert {t: sync.classify(t) for t in cases} == cases
+
+
+def test_readme_and_home_page_state_the_archive_as_it_is():
+    """The README said 13 posts while the archive held 60."""
+    entries = sync.archived_entries()
+    n = len(entries)
+    newest = max(entries, key=lambda p: (p["post_date"], p["file"]))
+    home = (ROOT / "index.html").read_text(encoding="utf-8")
+    assert f"All {n} posts," in (ROOT / "README.md").read_text(encoding="utf-8")
+    assert f"-->{n}, newest first<" in home
+    assert sync.summary(entries) in home
+    assert newest["file"][:-3] + ".html" in home
+    for e in entries:
+        text = (ROOT / "archive" / e["file"]).read_text(encoding="utf-8")
+        assert f"\ntype: {sync.classify(e['title'])}\n" in text, e["file"]

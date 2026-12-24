@@ -1,7 +1,7 @@
 ---
 title: "Research Rundown | Friday Findings | 11 December 2026"
 date: 2026-12-11
-type: edition
+type: friday findings
 url: https://varna.substack.com/p/research-rundown-friday-findings-2d4
 subtitle: "Hypertension control in southern hospitals, influenza seasons in India, WASH trials in India and Bangladesh, mapping Mumbai's slums, high-risk births in Bangladesh, and Nepal's tigers."
 source: varna.substack.com, fetched by scripts/sync_substack.py

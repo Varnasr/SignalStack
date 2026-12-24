@@ -1,7 +1,7 @@
 ---
 title: "Methods Monday | 5 October 2026"
 date: 2026-10-16
-type: other
+type: methods monday
 url: https://varna.substack.com/p/methods-monday-5-october-2026
 subtitle: "Question order, video interviews, local estimates and financial-health indicators: five developments worth examining before the next survey. "
 source: varna.substack.com, fetched by scripts/sync_substack.py

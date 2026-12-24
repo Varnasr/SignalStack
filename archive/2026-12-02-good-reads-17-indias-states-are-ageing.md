@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #17 | India's states are ageing at very different speeds"
 date: 2026-12-02
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-17-indias-states-are-ageing
 subtitle: "Roni Sikdar argues that India's states are ageing at different speeds and that families cannot supply all the care. The population figures hold up, but the care evidence dates from 2017-18."
 source: varna.substack.com, fetched by scripts/sync_substack.py

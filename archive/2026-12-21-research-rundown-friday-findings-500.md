@@ -1,7 +1,7 @@
 ---
 title: "Research Rundown | Friday Findings | 18 December 2026"
 date: 2026-12-21
-type: edition
+type: friday findings
 url: https://varna.substack.com/p/research-rundown-friday-findings-500
 subtitle: "ORS advice in India and Nigeria, newborn care in Pakistan, a thermal jacket in Bangladesh, chronic illness in India's missing middle, student suicides, and four centuries of tobacco tax."
 source: varna.substack.com, fetched by scripts/sync_substack.py

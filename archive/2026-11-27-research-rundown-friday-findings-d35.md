@@ -1,7 +1,7 @@
 ---
 title: "Research Rundown | Friday Findings | 27 November 2026"
 date: 2026-11-27
-type: edition
+type: friday findings
 url: https://varna.substack.com/p/research-rundown-friday-findings-d35
 subtitle: "Poverty nowcasts, rural air pollution, a school hygiene trial, maternal nutrition in Bangladesh, and early evidence on AI and work."
 source: varna.substack.com, fetched by scripts/sync_substack.py

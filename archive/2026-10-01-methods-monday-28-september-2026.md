@@ -1,7 +1,7 @@
 ---
 title: "Methods Monday | 28 September 2026"
 date: 2026-10-01
-type: other
+type: methods monday
 url: https://varna.substack.com/p/methods-monday-28-september-2026
 subtitle: "Interviewers, recall, probability scales and sampling designs, and the small choices that change what surveys measure."
 source: varna.substack.com, fetched by scripts/sync_substack.py

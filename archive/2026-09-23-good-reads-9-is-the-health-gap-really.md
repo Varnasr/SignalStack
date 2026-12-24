@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #9: Is the health gap really a wealth gap?"
 date: 2026-09-23
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-9-is-the-health-gap-really
 subtitle: "Public Health Initiative argues that socioeconomic status is the dominant determinant of health. The social gradient is clear. Explaining what produces it is harder."
 source: varna.substack.com, fetched by scripts/sync_substack.py

@@ -1,7 +1,7 @@
 ---
 title: "Research Rundown | Christmas and New Year Special"
 date: 2026-12-23
-type: edition
+type: special
 url: https://varna.substack.com/p/research-rundown-christmas-and-new
 subtitle: "Merry Christmas and an early happy new year. A look back at 2026, eleven posts to read over the holidays, and a break until 2 January 2027."
 source: varna.substack.com, fetched by scripts/sync_substack.py

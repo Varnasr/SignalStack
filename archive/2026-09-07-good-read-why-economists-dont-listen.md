@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #1 - Why Economists Don’t Listen: Tales From an Anthropology Spy in Economic"
 date: 2026-09-07
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-read-why-economists-dont-listen
 subtitle: "Vijayendra Rao | In Development"
 source: varna.substack.com, fetched by scripts/sync_substack.py

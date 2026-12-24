@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #15 | Who owns intelligence? Arundhati Roy on AI and extraction"
 date: 2026-10-17
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-15-who-owns-intelligence
 subtitle: "Arundhati Roy's new essay asks who controls the knowledge, labour and resources behind artificial intelligence. Her political economy argument deserves serious attention, even where her predictions outrun the evidence."
 source: varna.substack.com, fetched by scripts/sync_substack.py

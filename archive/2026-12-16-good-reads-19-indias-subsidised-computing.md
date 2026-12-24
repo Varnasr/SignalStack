@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #19 | India’s subsidised computing goes to AI builders while scientists wait"
 date: 2026-12-16
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-19-indias-subsidised-computing
 subtitle: "Sameer Saurav uses ThePrint’s count of IndiaAI compute approvals and the TOP500 rankings to argue that scientists outside big institutes are shut out. The allocation figures hold up; the hardware comparison and the costing need care."
 source: varna.substack.com, fetched by scripts/sync_substack.py

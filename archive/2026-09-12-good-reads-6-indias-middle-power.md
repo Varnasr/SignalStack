@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #6: India’s middle-power moment"
 date: 2026-09-12
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-6-indias-middle-power
 subtitle: "N. K. Singh sees a fractured global order as an opening for India. The harder question is whether diplomatic room for manoeuvre can be converted into economic and institutional influence."
 source: varna.substack.com, fetched by scripts/sync_substack.py

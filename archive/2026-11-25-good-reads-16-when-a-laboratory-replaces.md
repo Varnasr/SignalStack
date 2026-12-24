@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #16 | When a laboratory replaces a crop, the region pays"
 date: 2026-11-25
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-16-when-a-laboratory-replaces
 subtitle: "Benjamin Siegel argues that laboratory substitutes can remove a farming region's market faster than anyone plans for it. His history is convincing, but his proposed levy is untested."
 source: varna.substack.com, fetched by scripts/sync_substack.py

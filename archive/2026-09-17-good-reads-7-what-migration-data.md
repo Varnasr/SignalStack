@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #7: What migration data cannot tell us"
 date: 2026-09-17
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-7-what-migration-data
 subtitle: "Nehal Ahmed’s account of letters, telephone calls and Gulf migration from a village in Bihar is also a reminder that some of the consequences of migration sit outside the categories we usually measure"
 source: varna.substack.com, fetched by scripts/sync_substack.py

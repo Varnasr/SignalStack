@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #5: Can AI make informal work better?"
 date: 2026-09-12
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-5-can-ai-make-informal
 subtitle: "Anthony Tan argues that technology can improve earnings, credit and skills without requiring workers to become formal. "
 source: varna.substack.com, fetched by scripts/sync_substack.py

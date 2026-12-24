@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #2: Can India sustain its rise "
 date: 2026-09-12
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-2-can-india-sustain-its
 subtitle: "Duvvuri Subbarao begins with a useful provocation. India’s recent economic story looks considerably less secure once we move beyond the headline growth numbers."
 source: varna.substack.com, fetched by scripts/sync_substack.py

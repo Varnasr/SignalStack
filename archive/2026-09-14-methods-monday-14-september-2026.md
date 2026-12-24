@@ -1,7 +1,7 @@
 ---
 title: "Methods Monday | 14 September 2026"
 date: 2026-09-14
-type: other
+type: methods monday
 url: https://varna.substack.com/p/methods-monday-14-september-2026
 subtitle: "The strongest methods work this week asks a deceptively simple question: how much of a survey result is created by the machinery of measurement itself? "
 source: varna.substack.com, fetched by scripts/sync_substack.py

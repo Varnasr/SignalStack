@@ -1,7 +1,7 @@
 ---
 title: "Methods Monday | 7 December 2026"
 date: 2026-12-07
-type: other
+type: methods monday
 url: https://varna.substack.com/p/methods-monday-7-december-2026
 subtitle: "Hour thresholds in child labour statistics, a two-directional measure of the gender wage gap in India's casual work, and better estimators for respondent-driven sampling."
 source: varna.substack.com, fetched by scripts/sync_substack.py

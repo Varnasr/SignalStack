@@ -1,7 +1,7 @@
 ---
 title: "Methods Monday | 30 November 2026"
 date: 2026-11-30
-type: other
+type: methods monday
 url: https://varna.substack.com/p/methods-monday-30-november-2026
 subtitle: "Correcting election surveys for nonresponse, testing survey questions with simulated respondents, and designing short experiments to estimate long-term effects."
 source: varna.substack.com, fetched by scripts/sync_substack.py

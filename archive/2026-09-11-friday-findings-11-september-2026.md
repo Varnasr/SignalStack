@@ -1,7 +1,7 @@
 ---
 title: "Friday Findings | 11 September 2026"
 date: 2026-09-11
-type: other
+type: friday findings
 url: https://varna.substack.com/p/friday-findings-11-september-2026
 subtitle: "Public systems under pressure: automation in Bangladesh, TB diagnosis in Bihar, Nepal’s reconstruction bill, fertiliser dependence in India, and mounting food-system risks."
 source: varna.substack.com, fetched by scripts/sync_substack.py

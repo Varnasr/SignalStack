@@ -1,7 +1,7 @@
 ---
 title: "Methods Monday | 14 December 2026"
 date: 2026-12-14
-type: other
+type: methods monday
 url: https://varna.substack.com/p/methods-monday-14-december-2026
 subtitle: "Bracketing the people a census and an administrative list both miss, auditing language-model answers used to fill survey gaps, and cross-fitting in surveys that sample one cluster per stratum."
 source: varna.substack.com, fetched by scripts/sync_substack.py

@@ -1,7 +1,7 @@
 ---
 title: "Methods Monday | 23 November 2026"
 date: 2026-11-23
-type: other
+type: methods monday
 url: https://varna.substack.com/p/methods-monday-23-november-2026
 subtitle: "How a survey question's format shapes the answer, what missing-data assumptions require, and how Nepal's census was judged on accuracy, relevance and timeliness."
 source: varna.substack.com, fetched by scripts/sync_substack.py

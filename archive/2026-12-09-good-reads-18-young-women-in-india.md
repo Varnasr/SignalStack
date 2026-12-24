@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #18 | Young women in India lose study time to housework"
 date: 2026-12-09
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-18-young-women-in-india
 subtitle: "Subhasree Ghatak and Shanigarapu Bhargavi use the 2024 Time Use Survey to show where young women's hours go. The gender gaps are solid, but the claim that younger couples share housework more fairly rests on one ambiguous comparison."
 source: varna.substack.com, fetched by scripts/sync_substack.py

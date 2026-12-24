@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #8: Why are more rural women working?"
 date: 2026-09-21
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-8-why-are-more-rural-women
 subtitle: "Rural women’s employment has risen sharply since 2017. The causes remain disputed."
 source: varna.substack.com, fetched by scripts/sync_substack.py

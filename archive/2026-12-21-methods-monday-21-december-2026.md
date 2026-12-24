@@ -1,7 +1,7 @@
 ---
 title: "Methods Monday | 21 December 2026"
 date: 2026-12-21
-type: other
+type: methods monday
 url: https://varna.substack.com/p/methods-monday-21-december-2026
 subtitle: "Food consumption patterns from Mongolia’s household budget survey with design-based intervals, a pretrained model for areas with a handful of respondents, and what respondent-clustered standard errors measure in survey experiments."
 source: varna.substack.com, fetched by scripts/sync_substack.py

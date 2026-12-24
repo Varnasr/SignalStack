@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #3: What comes after industrialisation?"
 date: 2026-09-12
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-3-what-comes-after-industrialisation
 subtitle: "Why the old industrialisation route is narrowing, and what development policy might do instead."
 source: varna.substack.com, fetched by scripts/sync_substack.py

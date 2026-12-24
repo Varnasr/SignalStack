@@ -1,7 +1,7 @@
 ---
 title: "Research Rundown: Friday Findings -1 October 2026"
 date: 2026-10-01
-type: edition
+type: friday findings
 url: https://varna.substack.com/p/research-rundown-friday-findings-632
 subtitle: "Coal, drought and pregnancy, tribal representation, programme data, and the thin evidence behind urban climate-health action."
 source: varna.substack.com, fetched by scripts/sync_substack.py

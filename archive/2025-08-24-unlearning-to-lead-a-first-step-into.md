@@ -1,7 +1,7 @@
 ---
 title: "Good Reads 4# Unlearning to Lead: A First Step into Politics"
 date: 2025-08-24
-type: other
+type: good reads
 url: https://varna.substack.com/p/unlearning-to-lead-a-first-step-into
 subtitle: "I have always believed that development is a science of solutions. My entire career has been built on models, data, and the quiet confidence that complex problems can be solved with the right analysis"
 source: varna.substack.com, fetched by scripts/sync_substack.py

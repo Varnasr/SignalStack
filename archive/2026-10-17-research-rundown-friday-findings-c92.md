@@ -1,7 +1,7 @@
 ---
 title: "Research Rundown | Friday Findings | 9 October 2026"
 date: 2026-10-17
-type: edition
+type: friday findings
 url: https://varna.substack.com/p/research-rundown-friday-findings-c92
 subtitle: "New evidence on rural employment, women's enterprises, digital learning, public health and environmental risk, with studies from India, Bangladesh, Nepal and beyond."
 source: varna.substack.com, fetched by scripts/sync_substack.py

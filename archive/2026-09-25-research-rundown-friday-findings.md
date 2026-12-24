@@ -1,7 +1,7 @@
 ---
 title: "Research Rundown: Friday Findings - 25 September 2026"
 date: 2026-09-25
-type: edition
+type: friday findings
 url: https://varna.substack.com/p/research-rundown-friday-findings
 subtitle: "Forecast heat deaths, uneven digital access, missing MSME credit, and the fiscal consequences of climate shock in South Asia."
 source: varna.substack.com, fetched by scripts/sync_substack.py

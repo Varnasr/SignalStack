@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #11: What happens when South Asia has fewer children to educate?"
 date: 2026-09-27
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-11-what-happens-when-south
 subtitle: "South Asia’s child population is beginning to shrink. A World Bank analysis says that this could release substantial resources for education. Whether it produces better schools is another question..."
 source: varna.substack.com, fetched by scripts/sync_substack.py

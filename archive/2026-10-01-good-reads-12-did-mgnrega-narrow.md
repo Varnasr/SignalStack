@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #12: Did MGNREGA narrow the gender wage gap?"
 date: 2026-10-01
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-12-did-mgnrega-narrow
 subtitle: "Agricultural wages rose in the post-MGNREGA period. A new study asks whether the distance between women’s and men’s wages changed with them."
 source: varna.substack.com, fetched by scripts/sync_substack.py

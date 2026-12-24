@@ -1,7 +1,7 @@
 ---
 title: "Research Rundown | Friday Findings | 4 December 2026"
 date: 2026-12-04
-type: edition
+type: friday findings
 url: https://varna.substack.com/p/research-rundown-friday-findings-7d9
 subtitle: "Fruit and vegetable intake in India, typhoid vaccine herd protection in Dhaka, water and toilets after hazards in Bangladesh, rainfall instruments, wheat and soybean price volatility, and community microgrids."
 source: varna.substack.com, fetched by scripts/sync_substack.py

@@ -1,7 +1,7 @@
 ---
 title: "Good Reads #13 | When women lead, girls marry later. But there is a catch."
 date: 2026-10-07
-type: other
+type: good reads
 url: https://varna.substack.com/p/good-reads-13-when-women-lead-girls
 subtitle: "Women’s political representation in rural India delays marriage by expanding young women’s economic opportunities. A new study finds that marriage markets respond with a higher dowry."
 source: varna.substack.com, fetched by scripts/sync_substack.py
