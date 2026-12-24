@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-01. Published at [https://varna.substack.com/p/research-rundown-friday-findings-632](https://varna.substack.com/p/research-rundown-friday-findings-632). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown Friday Findings cover for 1 October 2026, showing a research desk with charts on changing sources of urban air pollution, drought and pregnancy outcomes, tribal representation and forest conservation, urban climate-health evidence, and a programme data-to-decision flow.](https://substackcdn.com/image/fetch/$s_!_1X-!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a630746-318c-489e-b45c-209c6fb9d864_1672x941.png)](https://substackcdn.com/image/fetch/$s_!_1X-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a630746-318c-489e-b45c-209c6fb9d864_1672x941.png)
-*Friday Findings for 1st October 2026*
+[![Research Rundown cover for: Research Rundown: Friday Findings -1 October 2026](https://substackcdn.com/image/fetch/$s_!HjlR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3eb1e0-63a0-4dd7-ad46-f596fd8bdd3c_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!HjlR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f3eb1e0-63a0-4dd7-ad46-f596fd8bdd3c_1920x1080.png)
+*Cover for Research Rundown: Friday Findings -1 October 2026.*
 
 ### programming note
 

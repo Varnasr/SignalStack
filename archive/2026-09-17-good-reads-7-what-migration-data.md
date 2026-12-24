@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-17. Published at [https://varna.substack.com/p/good-reads-7-what-migration-data](https://varna.substack.com/p/good-reads-7-what-migration-data). This file is a generated copy; the Substack post is the original.*
 
-[![Alt text: *Research Rundown Good Reads cover for “What migration data cannot tell us,” showing old letters and airmail envelopes, a photograph of a postman on a bicycle, a travel case and a distant city, reflecting Nehal Ahmed’s account of communication, family separation and Gulf migration.*](https://substackcdn.com/image/fetch/$s_!fkT2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F84b53dc6-3a91-476e-af9e-c3013eefb123_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!fkT2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F84b53dc6-3a91-476e-af9e-c3013eefb123_1536x1024.png)
-*Good Reads#7 on 17th September 2026*
+[![Research Rundown cover for: Good Reads #7: What migration data cannot tell us](https://substackcdn.com/image/fetch/$s_!7tvO!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb837e783-2380-4b3e-b20e-45319cc28c6e_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!7tvO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb837e783-2380-4b3e-b20e-45319cc28c6e_1920x1080.png)
+*Cover for Good Reads #7: What migration data cannot tell us.*
 
 [Read Nehal Ahmed, “Ranglal, hamari koi chitthi aayi hai?” in The Migration Story](https://themigrationstory.com/post/ranglal-hamari-koi-chitthi-aayi-hai)
 

@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-25. Published at [https://varna.substack.com/p/research-rundown-friday-findings](https://varna.substack.com/p/research-rundown-friday-findings). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown Friday Findings cover for 25 September 2026, showing a research desk with a heat-mortality forecast chart, digital-access indicators on a phone, an MSME credit form, an Asian growth chart, and a map of Nepal.](https://substackcdn.com/image/fetch/$s_!YEkS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b75363d-0b2d-4ef9-af32-0624e980e1a9_1672x941.png)](https://substackcdn.com/image/fetch/$s_!YEkS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b75363d-0b2d-4ef9-af32-0624e980e1a9_1672x941.png)
-*Friday Findings - 25th September 2026*
+[![Research Rundown cover for: Research Rundown: Friday Findings - 25 September 2026](https://substackcdn.com/image/fetch/$s_!4MXb!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F07632171-69a9-4aaf-8916-cab056578b94_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!4MXb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F07632171-69a9-4aaf-8916-cab056578b94_1920x1080.png)
+*Cover for Research Rundown: Friday Findings - 25 September 2026.*
 
 Heat mortality before the heat arrives, the limits of digital inclusion, Bangladesh’s missing MSME credit, and an Asian economy caught between energy prices and El Niño.
 

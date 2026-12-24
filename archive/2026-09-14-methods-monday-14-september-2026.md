@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-14. Published at [https://varna.substack.com/p/methods-monday-14-september-2026](https://varna.substack.com/p/methods-monday-14-september-2026). This file is a generated copy; the Substack post is the original.*
 
-[![Editorial illustration for Methods Monday showing the same survey question in English, Hindi, Bangla, Urdu and Tamil, alongside a South Asia map, magnifying glass, charts, translation notes and measuring tools.](https://substackcdn.com/image/fetch/$s_!FdXh!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68881d08-5bff-4477-b354-a68402f2df42_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!FdXh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68881d08-5bff-4477-b354-a68402f2df42_1536x1024.png)
-*Methods Monday - 14th September 2026*
+[![Research Rundown cover for: Methods Monday | 14 September 2026](https://substackcdn.com/image/fetch/$s_!fEiN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8d63b957-4853-4da3-8db5-919060dbc46f_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!fEiN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8d63b957-4853-4da3-8db5-919060dbc46f_1920x1080.png)
+*Cover for Methods Monday | 14 September 2026.*
 
 *Translation choices move means. AI coding performs differently across languages. Fieldwork stopping rules trade cost against uncertainty. Synthetic respondents reproduce some patterns while distorting others. For researchers working across multilingual and uneven survey environments in South Asia, these are practical problems.*
 

@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-12. Published at [https://varna.substack.com/p/good-reads-5-can-ai-make-informal](https://varna.substack.com/p/good-reads-5-can-ai-make-informal). This file is a generated copy; the Substack post is the original.*
 
-[![Alt text: Research Rundown Good Reads cover for “Can AI Make Informal Work Better?”, with a street vendor, delivery rider, smartphone map, helmet and work notes against a South Asian city backdrop, in the series’ textured cream, teal, rust and ochre editorial style.](https://substackcdn.com/image/fetch/$s_!K-Sh!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf88d70a-7776-4757-bc09-c9a6fc63aeb8_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!K-Sh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf88d70a-7776-4757-bc09-c9a6fc63aeb8_1536x1024.png)
-*Good Reads #5 AI and informal work*
+[![Research Rundown cover for: Good Reads #5: Can AI make informal work better?](https://substackcdn.com/image/fetch/$s_!CwBZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e19a023-f37b-4fca-9121-4ff08169fcf7_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!CwBZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e19a023-f37b-4fca-9121-4ff08169fcf7_1920x1080.png)
+*Cover for Good Reads #5: Can AI make informal work better?.*
 
 There is a useful reversal at the beginning of Anthony Tan’s essay in the September issue of Finance & Development. Much of the discussion about artificial intelligence begins with formal employment: which jobs will disappear, which occupations will change, and which workers will become more productive. Tan starts elsewhere.
 

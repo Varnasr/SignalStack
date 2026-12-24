@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-23. Published at [https://varna.substack.com/p/good-reads-9-is-the-health-gap-really](https://varna.substack.com/p/good-reads-9-is-the-health-gap-really). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown Good Reads #9 cover for “Is the health gap really a wealth gap?”, featuring Michael Marmot’s *The Health Gap*, books on health equity and social determinants of health, a stethoscope, tiffin and notebook listing income, housing, work, gender, environment and care, against an urban backdrop.](https://substackcdn.com/image/fetch/$s_!XejA!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F27f09bab-1837-4f03-b547-ff3ec1a4a5b4_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!XejA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F27f09bab-1837-4f03-b547-ff3ec1a4a5b4_1536x1024.png)
-*Good Reads #9 September 22, 2026*
+[![Research Rundown cover for: Good Reads #9: Is the health gap really a wealth gap?](https://substackcdn.com/image/fetch/$s_!feQV!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a606a75-c487-4de9-bcc1-a4afbe9fdde3_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!feQV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a606a75-c487-4de9-bcc1-a4afbe9fdde3_1920x1080.png)
+*Cover for Good Reads #9: Is the health gap really a wealth gap?.*
 
 Public Health Initiative’s *The Health Gap* begins with two people of the same age.
 

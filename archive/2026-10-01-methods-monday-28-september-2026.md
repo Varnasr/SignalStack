@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-01. Published at [https://varna.substack.com/p/methods-monday-28-september-2026](https://varna.substack.com/p/methods-monday-28-september-2026). This file is a generated copy; the Substack post is the original.*
 
-[![Editorial illustration for Methods Monday showing a household questionnaire with Hindi translation notes, interviewer probes, a probability scale, sampling-frame sheet, field notebook, map and magnifying glass.](https://substackcdn.com/image/fetch/$s_!scDM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F78a82638-8080-4c78-95d5-84db8abafc51_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!scDM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F78a82638-8080-4c78-95d5-84db8abafc51_1536x1024.png)
-*Methods Monday on 28th September, 2026*
+[![Research Rundown cover for: Methods Monday | 28 September 2026](https://substackcdn.com/image/fetch/$s_!fLKk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c039eb6-c619-4b62-bd5c-c697c7962541_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!fLKk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c039eb6-c619-4b62-bd5c-c697c7962541_1920x1080.png)
+*Cover for Methods Monday | 28 September 2026.*
 
 ### What interviewers change, what questionnaires create, and when prediction should enter sampling
 
