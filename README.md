@@ -12,7 +12,7 @@ Site: [varnasr.github.io/SignalStack](https://varnasr.github.io/SignalStack/).
 
 | Folder | What it holds |
 | --- | --- |
-| [`archive/`](archive/) | All 13 posts, June 2024 to September 2026, newest first, each with a link to the original. `SECTIONS.md` lists where each recurring section appears. |
+| [`archive/`](archive/) | <!-- archive-count -->All 76 posts, June 2024 to December 2026<!-- /archive-count -->, newest first, each with a link to the original. `SECTIONS.md` lists where each recurring section appears. |
 | [`companions/`](companions/) | Eight pages, one per recurring section: research praxis, disambiguation corner, methods corner, datasets, researchers worth following, papers and reports, books and long reads, tools and resources. Every entry links to its edition. |
 | [`tools/`](tools/) | Four Python scripts: `deletion_rate.py`, `poverty_lines.py`, `odds_likelihood.py`, `audits.py`. Standard library only. |
 | [`companions/errata.md`](companions/errata.md) | Corrections to the newsletter's own text. |

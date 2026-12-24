@@ -113,12 +113,28 @@ def list_posts() -> list[dict]:
     return out
 
 
+SERIES = [
+    # (type, one, several): the newsletter's series, in the order the home page
+    # names them. classify() decides which one a post belongs to by its title.
+    ("edition", "main edition", "main editions"),
+    ("daily", "daily", "dailies"),
+    ("friday findings", "Friday Findings", "Friday Findings"),
+    ("methods monday", "Methods Monday", "Methods Mondays"),
+    ("good reads", "Good Reads essay", "Good Reads essays"),
+    ("brief", "methods brief", "methods briefs"),
+    ("special", "holiday special", "holiday specials"),
+    ("other", "other post", "other posts"),
+]
+
+
 def classify(title: str) -> str:
+    """Which series a post belongs to. Friday Findings and the holiday
+    specials carry "Research Rundown" in their titles, so they are matched
+    before the main edition."""
     t = title.lower()
-    if "daily" in t:
-        return "daily"
-    if "brief" in t:
-        return "brief"
+    for name in ("friday findings", "methods monday", "good reads", "daily", "brief", "special"):
+        if name in t:
+            return name
     if "research rundown" in t:
         return "edition"
     return "other"
@@ -303,6 +319,49 @@ def headings(md: str) -> list[str]:
     return [m.group(2).strip() for m in re.finditer(r"^(#{2,4}) (.+)$", md, re.M)]
 
 
+def long_month(iso: str) -> str:
+    return date.fromisoformat(iso[:10]).strftime("%B %Y")
+
+
+def summary(posts: list[dict]) -> str:
+    """How many posts of each series, in words a reader can use."""
+    n = {}
+    for p in posts:
+        n[classify(p["title"])] = n.get(classify(p["title"]), 0) + 1
+    parts = [f"{n[k]} {one if n[k] == 1 else many}" for k, one, many in SERIES if n.get(k)]
+    return ", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else parts[0]
+
+
+def fill(path: Path, name: str, text: str) -> None:
+    """Replace what stands between <!-- name --> and <!-- /name -->."""
+    body = path.read_text(encoding="utf-8")
+    pattern = re.compile(rf"(<!-- {name} -->).*?(<!-- /{name} -->)", re.S)
+    body, hits = pattern.subn(lambda m: m.group(1) + text + m.group(2), body)
+    if hits != 1:
+        raise SystemExit(f"{path.name}: expected one <!-- {name} --> block, found {hits}")
+    path.write_text(body, encoding="utf-8")
+
+
+def fill_pages(posts: list[dict]) -> None:
+    """Write the archive's size and newest posts into the README and the home
+    page. posts is newest first."""
+    span = f"{long_month(posts[-1]['post_date'])} to {long_month(posts[0]['post_date'])}"
+    fill(ARCHIVE.parent / "README.md", "archive-count", f"All {len(posts)} posts, {span}")
+    home = ARCHIVE.parent / "index.html"
+    fill(home, "archive-total", f"{len(posts)}, newest first")
+    fill(home, "archive-summary", f"{span}: {summary(posts)}.")
+
+    def row(label: str, p: dict) -> str:
+        day = date.fromisoformat(p["post_date"][:10])
+        title = re.sub(r"^\W+", "", p["title"].strip())      # the house style has no emoji
+        return (f'\n    <a class="row" href="archive/{p["file"][:-3]}.html">\n'
+                f'      <span class="t"><b>{label}</b><span>{day.day} {day:%B %Y}</span></span>\n'
+                f'      <span class="d">{html.escape(title, quote=False)}</span>\n    </a>\n    ')
+
+    editions = [p for p in posts if classify(p["title"]) == "edition"]
+    fill(home, "archive-latest", row("Latest post", posts[0]).rstrip(" ") + row("Latest main edition", editions[0])[1:])
+
+
 def build_indexes(posts: list[dict]) -> None:
     """Index the union of the fetched posts and every file already archived,
     so a partial listing can never drop an archived post from the indexes."""
@@ -319,6 +378,8 @@ def build_indexes(posts: list[dict]) -> None:
         title = p["title"].strip().replace("|", "\\|")      # a pipe in a title breaks the table
         lines.append(f"| {p['post_date'][:10]} | {classify(p['title'])} | [{title}]({p['file']}) |")
     (ARCHIVE / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    fill_pages(posts)
 
     # Sections index: the recurring section headings across editions, so a
     # reader can follow "Research praxis" or "Researchers worth following"
