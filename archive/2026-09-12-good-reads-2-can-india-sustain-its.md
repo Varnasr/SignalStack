@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-12. Published at [https://varna.substack.com/p/good-reads-2-can-india-sustain-its](https://varna.substack.com/p/good-reads-2-can-india-sustain-its). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown Good Reads cover for Duvvuri Subbarao’s “Can India Sustain Its Rise?”, with an illustrated Indian city under construction beside books marked jobs, productivity and inclusion, rendered in a muted teal and rust print style.](https://substackcdn.com/image/fetch/$s_!mjgx!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76687dbf-8d7a-4452-978b-4a03e1929481_1672x941.png)](https://substackcdn.com/image/fetch/$s_!mjgx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76687dbf-8d7a-4452-978b-4a03e1929481_1672x941.png)
-*Research Rundown Goodreads Issue 2*
+[![Research Rundown cover for: Good Reads #2: Can India sustain its rise](https://substackcdn.com/image/fetch/$s_!iSse!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee852548-7d25-413d-a50b-9f205598ceb8_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!iSse!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee852548-7d25-413d-a50b-9f205598ceb8_1920x1080.png)
+*Cover for Good Reads #2: Can India sustain its rise.*
 
 Writing in the September issue of Finance & Development, the former RBI governor asks whether India can sustain its economic rise when employment, productivity and innovation remain persistent constraints. His timing is good. Much commentary on India continues to oscillate between celebration of its growth rates and predictions that it will become the world’s third-largest economy. Subbarao is interested in the machinery underneath those claims. ([IMF](https://www.imf.org/en/publications/fandd/issues/2026/09/can-india-sustain-its-rise-duvvuri-subbarao?utm_source=chatgpt.com))
 

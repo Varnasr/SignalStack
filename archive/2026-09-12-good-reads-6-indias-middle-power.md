@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-09-12. Published at [https://varna.substack.com/p/good-reads-6-indias-middle-power](https://varna.substack.com/p/good-reads-6-indias-middle-power). This file is a generated copy; the Substack post is the original.*
 
-[![N. K. Singh sees a fractured global order as an opening for India. The harder question is whether diplomatic room for manoeuvre can be converted into economic and institutional influence.](https://substackcdn.com/image/fetch/$s_!BHFz!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61e38875-2c9e-48b5-a552-4e3b3e5aa605_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!BHFz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61e38875-2c9e-48b5-a552-4e3b3e5aa605_1536x1024.png)
-*Good Reads 5# on Multilateralism*
+[![Research Rundown cover for: Good Reads #6: India’s middle-power moment](https://substackcdn.com/image/fetch/$s_!jT4p!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35c4abe6-6345-4703-b3cc-daedcdd79b66_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!jT4p!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35c4abe6-6345-4703-b3cc-daedcdd79b66_1920x1080.png)
+*Cover for Good Reads #6: India’s middle-power moment.*
 
 There is a familiar way of describing the current international order: fragmentation, weakening multilateral institutions, trade conflict, industrial policy, strategic competition and a retreat from the assumptions that governed globalisation for several decades.
 

@@ -11,8 +11,8 @@ source: varna.substack.com, fetched by scripts/sync_substack.py
 
 *2026-10-01. Published at [https://varna.substack.com/p/good-reads-12-did-mgnrega-narrow](https://varna.substack.com/p/good-reads-12-did-mgnrega-narrow). This file is a generated copy; the Substack post is the original.*
 
-[![Research Rundown Good Reads #12 cover, dated 30 September 2026, showing an agricultural wage table comparing male and female wages alongside a cultivated field, farm tool and grain, illustrating the gender wage gap in Indian agriculture.](https://substackcdn.com/image/fetch/$s_!VG_a!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F669d6f20-4c25-4407-bb52-6316776df8fb_1536x1024.png)](https://substackcdn.com/image/fetch/$s_!VG_a!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F669d6f20-4c25-4407-bb52-6316776df8fb_1536x1024.png)
-*GoodReads #12 on 30th September 2026*
+[![Research Rundown cover for: Good Reads #12: Did MGNREGA narrow the gender wage gap?](https://substackcdn.com/image/fetch/$s_!DWsH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3a28f76-df74-4a6d-a8c6-7e29d4c8b7a9_1920x1080.png)](https://substackcdn.com/image/fetch/$s_!DWsH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3a28f76-df74-4a6d-a8c6-7e29d4c8b7a9_1920x1080.png)
+*Cover for Good Reads #12: Did MGNREGA narrow the gender wage gap?.*
 
 There is a tempting story about MGNREGA and women’s wages.
 
